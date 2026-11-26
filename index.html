@@ -1,220 +1,830 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cardoso Correa — Advocacia empresarial</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#171310;--cream:#f9f5ee;--rose:#dcae94;--rd:#b47f68;--rs:#f3e7de;--cr:#c2183a;--mu:#bfa89c;--tx:#6b5d52;--wa:#25d366}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:#fffdfa}
-a{text-decoration:none;color:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 24px}
-.eb{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rd);font-weight:600}
-.c{text-align:center}
-h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:800;line-height:1.15;margin-top:10px}
-h2 em,.hero h1 em{font-style:normal;color:var(--cr)}
-.dk h2 em,.hero h1 em{color:var(--rose)}
-.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:16px 34px;font-weight:700;font-size:.95rem;border:0;cursor:pointer;font-family:inherit}
-.red{background:var(--cr);color:#fff}
-.btn svg{width:20px;height:20px;fill:currentColor}
-header{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.96);border-bottom:1px solid #eadfd3}
-header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.logo{display:flex;align-items:center;gap:12px}
-.mono{display:grid;place-items:center;width:40px;height:40px;background:var(--cr);color:#fff;font-weight:800;font-size:1.2rem;border-radius:8px}
-.bn{font-weight:800;font-size:1.1rem;color:var(--cr);line-height:1}
-.bn span{color:var(--rd)}
-.bn small{display:block;margin-top:5px;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rd)}
-nav{display:flex;gap:24px;font-size:.85rem;font-weight:500}
-nav a:hover{color:var(--cr)}
-@media(max-width:900px){nav{display:none}}
-section{padding:84px 0}
-.cream{background:var(--cream)}
-.dk{background:var(--ink);color:var(--cream)}
-.hero{position:relative;background:var(--ink);color:var(--cream);overflow:hidden;min-height:600px;display:flex;align-items:center;padding:0}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right}
-.hero .f{position:absolute;inset:0;background:linear-gradient(90deg,#171310 0%,rgba(23,19,16,.85) 35%,rgba(23,19,16,0) 70%)}
-.hero .w{position:relative;width:100%;padding-top:90px;padding-bottom:90px}
-.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;line-height:1.08;max-width:580px}
-.hero p{margin-top:24px;max-width:430px;font-size:1.1rem;color:var(--mu)}
-.hero .btn{margin-top:34px}
-.sc{position:absolute;right:32px;bottom:28px;text-align:right;font-weight:800;font-size:2.6rem;line-height:.92}
-.sc i{font-family:"DM Serif Display",serif;font-weight:400;color:var(--cr);font-size:3.4rem}
-@media(max-width:760px){.sc{display:none}}
-.g3{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:48px}
-.g4{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:48px}
-.pil{text-align:center}
-.dot{width:104px;height:104px;border:2px solid var(--cr);border-radius:50%;display:grid;place-items:center;margin:0 auto;color:var(--cr);font-size:2.2rem}
-.pil h3{margin-top:20px;font-size:1.08rem}
-.pil p,.card p,.area p,.lead{margin-top:10px;color:var(--tx);font-size:.95rem;line-height:1.6}
-.two{display:grid;gap:56px;align-items:center}
-@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}
-.ph{position:relative}
-.ph img,.im{width:100%;border-radius:18px;display:block;object-fit:cover}
-.bd{position:absolute;right:-10px;bottom:-20px;background:var(--cr);color:#fff;border-radius:16px;padding:18px 28px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
-.bd b{font-size:2.6rem;display:block;line-height:1}
-.bd small,.stats small{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase}
-ul.hl{list-style:none;margin-top:30px;display:grid;gap:22px}
-ul.hl li{display:flex;gap:18px}
-ul.hl i,.num{font-family:"DM Serif Display",serif;font-style:italic;color:var(--rd);font-size:1.7rem}
-ul.hl p{color:var(--tx);font-size:.92rem;margin-top:3px}
-.card{background:#fff;border-radius:18px;padding:32px;box-shadow:0 20px 50px -25px rgba(80,50,30,.35)}
-.ic{color:var(--cr);font-size:2rem}
-.card h3,.area h3{margin-top:14px;font-size:1.15rem}
-.areas{display:grid;gap:1px;background:#eadfd3;border:1px solid #eadfd3;border-radius:18px;overflow:hidden;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:48px}
-.area{background:#fffdfa;padding:38px;transition:.25s}
-.area:hover{background:var(--ink);color:var(--cream)}
-.area:hover p{color:var(--mu)}
-.stats{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));text-align:center}
-.stats b{display:block;font-size:3rem;font-weight:800;color:var(--rose)}
-.stats small{color:var(--mu)}
-.dk .lead{color:var(--mu)}
-.info{list-style:none;display:grid;gap:22px;margin-top:34px}
-.info li{display:flex;gap:16px;align-items:center}
-.info .ci{width:48px;height:48px;border-radius:50%;background:var(--rs);color:var(--cr);display:grid;place-items:center;flex-shrink:0;font-size:1.2rem}
-.info strong{display:block;margin-top:3px}
-form{background:var(--ink);border-radius:18px;padding:40px;display:grid;gap:16px}
-form label{color:var(--mu);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;display:grid;gap:8px}
-form input,form textarea{font:inherit;color:var(--cream);background:transparent;border:0;border-bottom:1px solid rgba(220,174,148,.45);padding:10px 2px;outline:0}
-form input:focus,form textarea:focus{border-color:var(--rose)}
-form .btn{justify-self:start;margin-top:8px}
-footer{background:var(--ink);color:var(--mu);font-size:.85rem}
-footer .w{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));padding-top:56px;padding-bottom:40px}
-footer .bn{color:var(--cream)}
-footer h5{color:var(--rd);font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
-footer p{margin-bottom:8px;line-height:1.6}
-footer a{color:var(--rose)}
-.cp{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;font-size:.75rem}
-.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .2s}
-.fab:hover{transform:scale(1.1)}
-.fab svg{width:30px;height:30px;fill:currentColor}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>69.976.292 Honorio Jose Ribeiro Neto | Edição de Cadastros, Listas e Produtos Gráficos</title>
+    <meta name="description" content="Empresa especializada em edição de cadastros, listas, diretórios comerciais e produtos gráficos em Osasco - SP. Precisão editorial e conformidade com a LGPD.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            700: '#1e3a5f',
+                            800: '#102a43',
+                            900: '#0a192f',
+                        },
+                        slatebrand: {
+                            700: '#334e68',
+                            800: '#243b53',
+                            900: '#102a43',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-navy-800 selection:text-white">
 
-<header><div class="w">
-<a class="logo" href="#home"><span class="mono">C</span><span class="bn">CARDOSO<span> CORREA</span><small>Advocacia empresarial</small></span></a>
-<nav><a href="#home">Home</a><a href="#quem-somos">Quem Somos</a><a href="#solucoes">Soluções</a><a href="#estrutura">Estrutura</a><a href="#trabalhe">Trabalhe conosco</a><a href="#contato">Contato</a></nav>
-</div></header>
+    <!-- ==================== CABEÇALHO / NAVEGAÇÃO ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logotipo / Marca -->
+                <a href="#inicio" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center shadow-md group-hover:bg-blue-700 transition-colors">
+                        <i class="fa-solid fa-layer-group text-lg"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-sm sm:text-base font-bold text-navy-900 leading-tight tracking-tight">
+                            Honorio Jose Ribeiro Neto
+                        </span>
+                        <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase">
+                            Edição & Produtos Gráficos
+                        </span>
+                    </div>
+                </a>
 
-<section class="hero" id="home">
-<img src="https://setoronline-atendimento.lovable.app/__l5e/assets-v1/9d87bbec-bb9a-41b7-bb70-b0e0ebf08e76/cardoso-hero.jpg" alt="Equipe de advogados reunida em reunião no escritório">
-<div class="f"></div>
-<div class="w">
-<h1>Segurança jurídica. <em>Resultado.</em></h1>
-<p>Advocacia empresarial para quem decide rápido e não pode errar.</p>
-<a class="btn red" href="https://wa.me/5521920386901?text=Ol%C3%A1%2C%20Gostaria%20de%20um%20Atendimento%3A%20" target="_blank" rel="noreferrer">Entre em contato</a>
-</div>
-<div class="sc">A gente<br>entra pra <i>vencer.</i></div>
-</section>
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-sm font-medium text-slate-600 hover:text-navy-800 transition-colors">Início</a>
+                    <a href="#quem-somos" class="text-sm font-medium text-slate-600 hover:text-navy-800 transition-colors">Quem Somos</a>
+                    <a href="#servicos" class="text-sm font-medium text-slate-600 hover:text-navy-800 transition-colors">Serviços</a>
+                    <a href="#privacidade" class="text-sm font-medium text-slate-600 hover:text-navy-800 transition-colors">Políticas e Privacidade</a>
+                    <a href="#contato" class="px-5 py-2.5 rounded-xl bg-navy-800 text-white text-sm font-semibold hover:bg-blue-700 transition-all shadow-sm hover:shadow">
+                        Fale Conosco
+                    </a>
+                </nav>
 
-<section>
-<div class="w">
-<p class="eb c">Onde tecnologia encontra resultado</p>
-<div class="g3"><div class="pil"><div class="dot">◎</div><h3>Atuação Nacional Integrada</h3><p>Presença em todo o território nacional, com estrutura pronta para um atendimento ágil, eficiente e personalizado onde o cliente precisar.</p></div><div class="pil"><div class="dot">▤</div><h3>Inteligência Jurídica e Dados</h3><p>Análise estratégica e governança de dados voltadas à previsibilidade jurídica, apoiando decisões com máxima segurança.</p></div><div class="pil"><div class="dot">✦</div><h3>Corpo Técnico Especializado</h3><p>Equipe multidisciplinar que combina conhecimento jurídico aprofundado a fluxos operacionais seguros e otimizados.</p></div></div>
-</div>
-</section>
+                <!-- Botão Menu Mobile -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="p-3 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
 
-<section class="cream" id="quem-somos">
-<div class="w two">
-<div class="ph"><img src="https://setoronline-atendimento.lovable.app/__l5e/assets-v1/1ebb3711-1bb6-48ce-a3e5-22de405d9c18/cardoso-office.jpg" alt="Sala de reuniões com vista para a cidade"><div class="bd"><b>30+</b><small>anos de atuação</small></div></div>
-<div>
-<p class="eb">Quem somos</p>
-<h2>Tradição, estratégia e <em>inovação jurídica</em></h2>
-<p class="lead">A Cardoso Correa nasceu do propósito de oferecer uma advocacia próxima, técnica e orientada a resultados. Hoje unimos experiência, tecnologia e inteligência de dados para antecipar riscos e transformar questões jurídicas em vantagens competitivas.</p>
-<ul class="hl"><li><i>01</i><div><h4>Mais de 30 anos</h4><p>De sólida atuação no mercado jurídico nacional.</p></div></li><li><i>02</i><div><h4>Atuação nacional integrada</h4><p>Estrutura preparada para atender com agilidade em qualquer estado.</p></div></li><li><i>03</i><div><h4>Inteligência jurídica e dados</h4><p>Governança de informação para decisões previsíveis e seguras.</p></div></li><li><i>04</i><div><h4>Corpo técnico especializado</h4><p>Diretorias especializadas e equipe multidisciplinar.</p></div></li></ul>
-</div>
-</div>
-</section>
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-900">Início</a>
+            <a href="#quem-somos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-900">Quem Somos</a>
+            <a href="#servicos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-900">Serviços</a>
+            <a href="#privacidade" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-900">Políticas e Privacidade</a>
+            <div class="pt-2">
+                <a href="#contato" class="mobile-link block w-full text-center px-4 py-3 rounded-xl bg-navy-800 text-white font-semibold hover:bg-blue-700">
+                    Solicitar Orçamento
+                </a>
+            </div>
+        </div>
+    </header>
 
-<section>
-<div class="w">
-<p class="eb c">Nossos valores</p>
-<h2 class="c">O que nos guia</h2>
-<div class="g4"><div class="card"><span class="ic">⚖</span><h3>Ética</h3><p>Conduta transparente e responsável em todas as relações.</p></div><div class="card"><span class="ic">⛨</span><h3>Segurança</h3><p>Decisões fundamentadas e processos protegidos.</p></div><div class="card"><span class="ic">➶</span><h3>Estratégia</h3><p>Visão de negócio aliada à técnica jurídica.</p></div><div class="card"><span class="ic">★</span><h3>Excelência</h3><p>Rigor técnico e entrega de valor em cada etapa.</p></div></div>
-</div>
-</section>
+    <main>
+        <!-- ==================== SEÇÃO HERO / INÍCIO ==================== -->
+        <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-navy-900 via-navy-800 to-slate-900 text-white py-20 lg:py-28">
+            <!-- Padrão decorativo sutil -->
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+                <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                    <defs>
+                        <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+                </svg>
+            </div>
 
-<section class="cream" id="solucoes">
-<div class="w">
-<p class="eb c">Soluções</p>
-<h2 class="c">Soluções sob medida <em>para cada negócio</em></h2>
-<p class="lead c">Atuação consultiva e contenciosa integrada, com tecnologia e dados a favor do cliente.</p>
-<div class="areas"><div class="area"><span class="num">01</span><h3>Contencioso Cível</h3><p>Gestão estratégica de carteiras de processos em todo o país.</p></div><div class="area"><span class="num">02</span><h3>Recuperação de Crédito</h3><p>Cobrança judicial e extrajudicial com foco em resultado.</p></div><div class="area"><span class="num">03</span><h3>Direito Empresarial</h3><p>Estruturação societária, governança e operações.</p></div><div class="area"><span class="num">04</span><h3>Trabalhista</h3><p>Atuação preventiva e consultiva para reduzir passivos.</p></div><div class="area"><span class="num">05</span><h3>Tributário</h3><p>Planejamento e defesa em questões fiscais.</p></div><div class="area"><span class="num">06</span><h3>Contratos</h3><p>Elaboração, revisão e negociação de contratos complexos.</p></div></div>
-<p class="c" style="margin-top:48px"><a class="btn red" href="https://wa.me/5521920386901?text=Ol%C3%A1%2C%20Gostaria%20de%20um%20Atendimento%3A%20" target="_blank" rel="noreferrer">Fale com um especialista</a></p>
-</div>
-</section>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Texto Principal -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-blue-200 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-certificate text-blue-400"></i>
+                            <span>CNAE 58.19-1-00 • Excelência Editorial e Gráfica</span>
+                        </div>
 
-<section class="dk" id="estrutura" style="padding:64px 0">
-<div class="w stats"><div><b>30+</b><small>anos de mercado</small></div><div><b>27</b><small>estados atendidos</small></div><div><b>200+</b><small>profissionais</small></div><div><b>24h</b><small>monitoramento de dados</small></div></div>
-</section>
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                            Organização de Informações, Edição de Cadastros e Produtos Gráficos
+                        </h1>
 
-<section>
-<div class="w two">
-<img class="im" src="https://setoronline-atendimento.lovable.app/__l5e/assets-v1/1ebb3711-1bb6-48ce-a3e5-22de405d9c18/cardoso-office.jpg" alt="Sala de reuniões da sede" loading="lazy">
-<div>
-<p class="eb">Estrutura</p>
-<h2>Tecnologia e pessoas <em>trabalhando juntas</em></h2>
-<p class="lead">Nossa sede concentra as diretorias especializadas, o núcleo de inteligência de dados e as equipes de atendimento, conectados a uma rede de correspondentes em todo o Brasil.</p>
-<p class="lead">Sistemas próprios garantem acompanhamento em tempo real, relatórios gerenciais e total rastreabilidade de cada demanda.</p>
-</div>
-</div>
-</section>
+                        <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                            Transformamos dados brutos e conteúdos institucionais em cadastros estruturados, listas comerciais precisas, catálogos e publicações gráficas de alto padrão técnico e visual.
+                        </p>
 
-<section class="dk" id="trabalhe">
-<div class="w two">
-<div>
-<p class="eb">Trabalhe conosco</p>
-<h2>Faça parte <em>do nosso time</em></h2>
-<p class="lead">Acreditamos que nosso sucesso é impulsionado pelas pessoas talentosas que compõem nossa equipe.</p>
-<p class="lead">Trabalhar na Cardoso Correa é fazer parte de um time inovador, que valoriza colaboração, criatividade e desenvolvimento pessoal e profissional.</p>
-<p style="margin-top:34px"><a class="btn red" href="https://wa.me/5521920386901?text=Ol%C3%A1%2C%20gostaria%20de%20enviar%20meu%20curr%C3%ADculo." target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Enviar meus dados</a></p>
-</div>
-<img class="im" src="https://setoronline-atendimento.lovable.app/__l5e/assets-v1/1fdc54b5-2a47-4f17-9e20-a4dd981bbcba/cardoso-team.jpg" alt="Equipe reunida em volta de uma mesa" loading="lazy">
-</div>
-</section>
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="#servicos" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base transition-all shadow-lg shadow-blue-900/40">
+                                Conheça Nossos Serviços
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                            <a href="#contato" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm sm:text-base transition-all">
+                                Solicitar Orçamento
+                            </a>
+                        </div>
 
-<section id="contato">
-<div class="w two" style="align-items:start">
-<div>
-<p class="eb">Contato</p>
-<h2>Vamos conversar sobre <em>o seu negócio</em></h2>
-<ul class="info">
-<li><span class="ci">☎</span><div><p class="eb">Telefone</p><strong><a href="tel:08000000000">0800 000 0000</a></strong></div></li>
-<li><span class="ci">✉</span><div><p class="eb">E-mail</p><strong><a href="mailto:contato@cardosocorrea.com.br">contato@cardosocorrea.com.br</a></strong></div></li>
-<li><span class="ci">⌖</span><div><p class="eb">Endereço</p><strong>Av. Paulista, 1000 – 12º andar, Bela Vista, São Paulo/SP, CEP 01310-100</strong></div></li>
-</ul>
-</div>
-<form id="f" action="https://wa.me/5521920386901" method="get" target="_blank">
-<label>Nome<input name="n" required></label>
-<label>E-mail<input name="e" type="email" required></label>
-<label>Telefone<input name="t" type="tel"></label>
-<label>Mensagem<textarea name="m" rows="4" required></textarea></label>
-<input type="hidden" name="text">
-<button class="btn red" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
-</form>
-</div>
-</section>
+                        <!-- Indicadores de Confiança -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+                            <div>
+                                <p class="text-xl sm:text-2xl font-bold text-white">100%</p>
+                                <p class="text-xs sm:text-sm text-slate-400">Adequação LGPD</p>
+                            </div>
+                            <div>
+                                <p class="text-xl sm:text-2xl font-bold text-white">Rigor</p>
+                                <p class="text-xs sm:text-sm text-slate-400">Revisão Editorial</p>
+                            </div>
+                            <div>
+                                <p class="text-xl sm:text-2xl font-bold text-white">Osasco - SP</p>
+                                <p class="text-xs sm:text-sm text-slate-400">Atendimento Nacional</p>
+                            </div>
+                        </div>
+                    </div>
 
-<footer>
-<div class="w">
-<div><span class="bn">CARDOSO<span> CORREA</span><small>Advocacia empresarial</small></span></div>
-<div><h5>Endereço</h5><p>Av. Paulista, 1000 – 12º andar, Bela Vista, São Paulo/SP</p><p>Encarregado de dados (DPO): <a href="mailto:dpo@cardosocorrea.com.br">dpo@cardosocorrea.com.br</a></p></div>
-<div><h5>Canais de atendimento</h5><p><a href="tel:08000000000">0800 000 0000</a></p><p><a href="mailto:contato@cardosocorrea.com.br">contato@cardosocorrea.com.br</a></p><p><a href="https://wa.me/5521920386901?text=Ol%C3%A1%2C%20Gostaria%20de%20um%20Atendimento%3A%20" target="_blank" rel="noreferrer">WhatsApp</a></p></div>
-</div>
-<div class="cp"><div class="w" style="padding:0 24px;display:block">© 2026 Cardoso Correa. Todos os direitos reservados.</div></div>
-</footer>
+                    <!-- Card Visual Corporativo -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                            <div class="flex items-center justify-between pb-6 border-b border-white/10">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center">
+                                        <i class="fa-solid fa-file-lines text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h2 class="text-sm font-semibold text-white">Soluções Editoriais</h2>
+                                        <p class="text-xs text-slate-400">Estruturação & Diagramação</p>
+                                    </div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-medium">Ativo</span>
+                            </div>
 
-<a class="fab" href="https://wa.me/5521920386901?text=Ol%C3%A1%2C%20Gostaria%20de%20um%20Atendimento%3A%20" target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+                            <ul class="space-y-4 my-6">
+                                <li class="flex items-start space-x-3">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-check text-xs"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-semibold text-white">Saneamento e Edição de Cadastros</p>
+                                        <p class="text-xs text-slate-300">Padronização, higienização e indexação de registros.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-check text-xs"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-semibold text-white">Listas e Diretórios Setoriais</p>
+                                        <p class="text-xs text-slate-300">Compilação organizada para consulta rápida e precisa.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-check text-xs"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-semibold text-white">Catálogos, Guias e Manuais</p>
+                                        <p class="text-xs text-slate-300">Projetos gráficos prontos para impressão ou meio digital.</p>
+                                    </div>
+                                </li>
+                            </ul>
 
-<script>
-document.getElementById("f").addEventListener("submit",function(){var f=this;
-f.text.value="Olá, Gostaria de um Atendimento:\nNome: "+f.n.value+"\nE-mail: "+f.e.value+"\nTelefone: "+f.t.value+"\nMensagem: "+f.m.value;
-["n","e","t","m"].forEach(function(k){f[k].disabled=true});
-setTimeout(function(){["n","e","t","m"].forEach(function(k){f[k].disabled=false});f.reset()},500)});
-</script>
+                            <div class="p-4 rounded-xl bg-navy-950/60 border border-white/10 text-xs text-slate-300 flex items-center justify-between">
+                                <span>CNPJ: 69.976.292/0001-07</span>
+                                <span class="text-blue-300 font-medium">Empresa Regularizada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO QUEM SOMOS ==================== -->
+        <section id="quem-somos" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Coluna Esquerda: Destaques Institucionais -->
+                    <div class="lg:col-span-5 order-2 lg:order-1">
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-xl bg-navy-800 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-bullseye text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-base font-bold text-navy-900">Nossa Missão</h3>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                        Assegurar clareza, integridade e excelência na organização de informações cadastrais e na edição de produtos gráficos para empresas e instituições.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-slate-200 pt-6 flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-xl bg-blue-700 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-shield-halved text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-base font-bold text-navy-900">Compromisso Ético e Legal</h3>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                        Operamos em total conformidade com a legislação brasileira, priorizando a confidencialidade, segurança da informação e respeito aos direitos dos titulares de dados.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-slate-200 pt-6 flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-xl bg-slate-800 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-base font-bold text-navy-900">Sede em Osasco - SP</h3>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                        Estrategicamente localizada no bairro Veloso, em Osasco (SP), atendendo clientes locais e de todo o território nacional com agilidade.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Texto Institucional -->
+                    <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+                        <div class="inline-block px-3.5 py-1.5 rounded-lg bg-navy-50 text-navy-800 text-xs font-bold uppercase tracking-wider">
+                            Quem Somos
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                            Precisão editorial e rigor técnico na estruturação de dados e materiais gráficos
+                        </h2>
+                        <p class="text-base text-slate-600 leading-relaxed">
+                            A <strong class="text-navy-900">69.976.292 Honorio Jose Ribeiro Neto</strong> é uma empresa brasileira sediada em Osasco, São Paulo, especializada na atividade de <strong>Edição de cadastros, listas e de outros produtos gráficos (CNAE 58.19-1-00)</strong>.
+                        </p>
+                        <p class="text-base text-slate-600 leading-relaxed">
+                            No cenário corporativo atual, informações desorganizadas geram retrabalho e perda de oportunidades. Nossa atuação foca em transformar conjuntos de dados, registros comerciais e conteúdos técnicos em publicações estruturadas, legíveis e confiáveis — tanto para distribuição impressa quanto para ambientes digitais.
+                        </p>
+                        <p class="text-base text-slate-600 leading-relaxed">
+                            Cada projeto é conduzido com critérios rigorosos de padronização, revisão ortográfica e técnica, layout funcional e absoluto sigilo empresarial.
+                        </p>
+
+                        <!-- Selos de Valores -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="flex items-center space-x-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                <i class="fa-solid fa-check-circle text-blue-700 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-800">Confiabilidade Documental</span>
+                            </div>
+                            <div class="flex items-center space-x-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                <i class="fa-solid fa-check-circle text-blue-700 text-lg"></i>
+                                <span class="text-sm font-semibold text-slate-800">Acabamento Editorial Limpo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO SERVIÇOS ==================== -->
+        <section id="servicos" class="py-20 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Cabeçalho da Seção -->
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <span class="inline-block px-3.5 py-1.5 rounded-lg bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider">
+                        Nossas Especialidades
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">
+                        Serviços Editoriais e Gráficos
+                    </h2>
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        Soluções completas alinhadas ao CNAE 58.19-1-00 para organizar, editar e publicar informações estratégicas com qualidade profissional.
+                    </p>
+                </div>
+
+                <!-- Grid de 4 Cards de Serviços -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Serviço 1 -->
+                    <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-navy-800 text-white flex items-center justify-center mb-6 shadow-sm">
+                                <i class="fa-solid fa-database text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy-900 mb-3">
+                                Edição de Cadastros e Bancos de Dados
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                                Estruturação, higienização, atualização e padronização de registros cadastrais empresariais e institucionais. Eliminamos duplicidades e inconsistências para garantir bases íntegras e prontas para publicação ou consulta.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Padronização</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Indexação</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Higienização</span>
+                        </div>
+                    </div>
+
+                    <!-- Serviço 2 -->
+                    <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-blue-700 text-white flex items-center justify-center mb-6 shadow-sm">
+                                <i class="fa-solid fa-list-check text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy-900 mb-3">
+                                Elaboração de Listas e Diretórios Comerciais
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                                Compilação, categorização e edição de listas setoriais, guias de fornecedores, anuários e diretórios comerciais. Organização lógica por segmentos, regiões ou ordem alfabética para máxima usabilidade.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Diretórios Setoriais</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Guias Comerciais</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Classificação</span>
+                        </div>
+                    </div>
+
+                    <!-- Serviço 3 -->
+                    <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-slate-800 text-white flex items-center justify-center mb-6 shadow-sm">
+                                <i class="fa-solid fa-book-open text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy-900 mb-3">
+                                Edição e Diagramação de Outros Produtos Gráficos
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                                Desenvolvimento editorial e fechamento técnico de catálogos de produtos, guias técnicos, manuais operacionais, folhetos informativos e materiais corporativos adaptados tanto para impressão gráfica quanto para distribuição digital (PDF interativo).
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Catálogos</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Manuais & Guias</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Impresso e Digital</span>
+                        </div>
+                    </div>
+
+                    <!-- Serviço 4 -->
+                    <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-navy-700 text-white flex items-center justify-center mb-6 shadow-sm">
+                                <i class="fa-solid fa-spell-check text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy-900 mb-3">
+                                Revisão e Padronização Editorial
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                                Conferência minuciosa de textos, tabelas, códigos, numerações e normas ortográficas. Garantimos uniformidade visual e textual em toda a publicação antes da liberação final para gráfica ou publicação eletrônica.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Revisão Textual</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Conferência de Dados</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Controle de Qualidade</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO POLÍTICAS E PRIVACIDADE (LGPD) ==================== -->
+        <section id="privacidade" class="py-20 bg-white border-t border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Cabeçalho -->
+                <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-lock"></i>
+                        <span>Conformidade LGPD • Lei nº 13.709/2018</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">
+                        Políticas de Privacidade e Proteção de Dados
+                    </h2>
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        Transparência, segurança e responsabilidade no tratamento de informações cadastrais e dados pessoais pela <strong>69.976.292 Honorio Jose Ribeiro Neto</strong>.
+                    </p>
+                </div>
+
+                <!-- Navegação por Abas Interativas -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <div class="flex flex-wrap border-b border-slate-200 bg-slate-100/80" role="tablist">
+                        <button type="button" onclick="switchPrivacyTab('tab-geral')" id="btn-tab-geral" class="privacy-tab-btn flex-1 min-w-[160px] py-4 px-4 text-sm font-semibold text-navy-900 bg-white border-b-2 border-navy-800 transition-all text-center">
+                            1. Diretrizes Gerais
+                        </button>
+                        <button type="button" onclick="switchPrivacyTab('tab-dados')" id="btn-tab-dados" class="privacy-tab-btn flex-1 min-w-[160px] py-4 px-4 text-sm font-medium text-slate-600 hover:text-navy-900 transition-all text-center">
+                            2. Tratamento de Cadastros
+                        </button>
+                        <button type="button" onclick="switchPrivacyTab('tab-direitos')" id="btn-tab-direitos" class="privacy-tab-btn flex-1 min-w-[160px] py-4 px-4 text-sm font-medium text-slate-600 hover:text-navy-900 transition-all text-center">
+                            3. Direitos do Titular
+                        </button>
+                        <button type="button" onclick="switchPrivacyTab('tab-cookies')" id="btn-tab-cookies" class="privacy-tab-btn flex-1 min-w-[160px] py-4 px-4 text-sm font-medium text-slate-600 hover:text-navy-900 transition-all text-center">
+                            4. Segurança e Cookies
+                        </button>
+                    </div>
+
+                    <!-- Conteúdo das Abas -->
+                    <div class="p-6 sm:p-10 bg-white">
+                        <!-- Aba 1 -->
+                        <div id="tab-geral" class="privacy-tab-content space-y-4">
+                            <h3 class="text-xl font-bold text-navy-900">1. Compromisso com a Privacidade e Controlador</h3>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                A empresa <strong>69.976.292 Honorio Jose Ribeiro Neto</strong>, inscrita no CNPJ sob o nº <strong>69.976.292/0001-07</strong>, com sede na R Deocleciana Serafina de Souza, 232, Casa 3, Veloso, Osasco - SP, CEP 06154-030, reafirma seu compromisso irrestrito com a privacidade e a proteção de dados pessoais, em estrita observância à <strong>Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018)</strong>.
+                            </p>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                Esta Política explica como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por clientes, parceiros, fornecedores e visitantes deste site institucional.
+                            </p>
+                            <div class="p-4 rounded-xl bg-navy-50 border border-navy-100 text-sm text-navy-900">
+                                <strong>Princípios adotados:</strong> Finalidade legítima, adequação, necessidade mínima, transparência, prevenção contra incidentes e não discriminação.
+                            </div>
+                        </div>
+
+                        <!-- Aba 2 -->
+                        <div id="tab-dados" class="privacy-tab-content hidden space-y-4">
+                            <h3 class="text-xl font-bold text-navy-900">2. Tratamento de Dados Cadastrais e Listas Comerciais</h3>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                Em virtude da nossa atividade principal de <em>Edição de cadastros, listas e de outros produtos gráficos (CNAE 58.19-1-00)</em>, atuamos frequentemente como <strong>Operadora</strong> ou <strong>Controladora</strong> de dados corporativos e comerciais:
+                            </p>
+                            <ul class="space-y-2.5 text-sm sm:text-base text-slate-600 list-disc pl-5">
+                                <li><strong>Dados Corporativos Públicos:</strong> Informações empresariais tornadas manifestamente públicas pelo titular ou extraídas de fontes oficiais (razão social, CNPJ, endereço comercial e telefone institucional) são tratadas conforme o art. 7º, § 4º da LGPD.</li>
+                                <li><strong>Bases de Clientes (Operação sob Contrato):</strong> Quando recebemos bancos de dados de empresas contratantes para diagramação, revisão ou edição de catálogos e listas, tratamos os dados estritamente segundo as instruções contratuais do Controlador, sem compartilhamento com terceiros.</li>
+                                <li><strong>Dados de Atendimento:</strong> Nome, e-mail, telefone e mensagem enviados pelo formulário de contato são utilizados exclusivamente para responder solicitações de orçamento e prestar suporte comercial.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Aba 3 -->
+                        <div id="tab-direitos" class="privacy-tab-content hidden space-y-4">
+                            <h3 class="text-xl font-bold text-navy-900">3. Direitos dos Titulares de Dados (Art. 18 da LGPD)</h3>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                A qualquer momento, o titular de dados pessoais poderá solicitar à <strong>69.976.292 Honorio Jose Ribeiro Neto</strong>, de forma gratuita e facilitada:
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700">
+                                    <i class="fa-solid fa-check text-blue-700 mr-2"></i>Confirmação da existência de tratamento
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700">
+                                    <i class="fa-solid fa-check text-blue-700 mr-2"></i>Acesso aos dados cadastrais mantidos
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700">
+                                    <i class="fa-solid fa-check text-blue-700 mr-2"></i>Correção de dados incompletos ou desatualizados
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700">
+                                    <i class="fa-solid fa-check text-blue-700 mr-2"></i>Eliminação ou oposição ao tratamento
+                                </div>
+                            </div>
+                            <p class="text-sm text-slate-600 pt-2">
+                                As requisições podem ser encaminhadas diretamente através do nosso canal de atendimento na seção de Contato ou por correspondência física ao endereço da sede em Osasco - SP.
+                            </p>
+                        </div>
+
+                        <!-- Aba 4 -->
+                        <div id="tab-cookies" class="privacy-tab-content hidden space-y-4">
+                            <h3 class="text-xl font-bold text-navy-900">4. Segurança da Informação e Política de Cookies</h3>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                Adotamos medidas técnicas e administrativas aptas a proteger os dados pessoais e arquivos editoriais contra acessos não autorizados, perda, alteração ou divulgação indevida. Os arquivos recebidos para edição gráfica são mantidos em ambiente controlado e descartados de forma segura após a conclusão do projeto, salvo obrigação legal de guarda.
+                            </p>
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                <strong>Uso de Cookies:</strong> Este website utiliza apenas cookies estritamente necessários para o funcionamento adequado da interface, responsividade e segurança da navegação, não realizando comercialização de perfis comportamentais de visitantes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO CONTATO / ORÇAMENTO ==================== -->
+        <section id="contato" class="py-20 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    <!-- Informações de Contato -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="inline-block px-3.5 py-1.5 rounded-lg bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider">
+                            Atendimento Corporativo
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                            Solicite uma proposta ou tire suas dúvidas
+                        </h2>
+                        <p class="text-base text-slate-600 leading-relaxed">
+                            Entre em contato para solicitar orçamentos de edição de cadastros, organização de listas comerciais, diagramação de catálogos ou solicitações referentes à LGPD.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start space-x-4 p-4 rounded-2xl bg-white border border-slate-200">
+                                <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase text-slate-400">Razão Social</p>
+                                    <p class="text-sm font-semibold text-navy-900">69.976.292 Honorio Jose Ribeiro Neto</p>
+                                    <p class="text-xs text-slate-500 mt-0.5">CNPJ: 69.976.292/0001-07</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4 p-4 rounded-2xl bg-white border border-slate-200">
+                                <div class="w-10 h-10 rounded-xl bg-blue-700 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase text-slate-400">Endereço Comercial</p>
+                                    <p class="text-sm font-medium text-slate-800 leading-snug">
+                                        R Deocleciana Serafina de Souza, 232, Casa 3<br>
+                                        Veloso, Osasco - SP • CEP: 06154-030 • Brasil
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4 p-4 rounded-2xl bg-white border border-slate-200">
+                                <div class="w-10 h-10 rounded-xl bg-slate-800 text-white flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase text-slate-400">Horário de Atendimento</p>
+                                    <p class="text-sm font-medium text-slate-800">Segunda a Sexta-feira, das 08h30 às 18h00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulário Funcional -->
+                    <div class="lg:col-span-7">
+                        <div class="bg-white rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+                            <h3 class="text-xl font-bold text-navy-900 mb-6">Envie sua Mensagem</h3>
+
+                            <!-- Caixa de Feedback Visual (Oculta inicialmente) -->
+                            <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl border text-sm flex items-start space-x-3" role="alert">
+                                <i id="feedback-icon" class="fa-solid fa-circle-check text-lg mt-0.5"></i>
+                                <div>
+                                    <p id="feedback-title" class="font-bold"></p>
+                                    <p id="feedback-message" class="mt-0.5"></p>
+                                </div>
+                            </div>
+
+                            <form id="contact-form" class="space-y-5" novalidate>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="nome" class="block text-sm font-semibold text-slate-700 mb-1.5">Nome Completo *</label>
+                                        <input type="text" id="nome" name="nome" required placeholder="Ex: João Silva"
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label for="empresa" class="block text-sm font-semibold text-slate-700 mb-1.5">Empresa / Organização</label>
+                                        <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa"
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="email" class="block text-sm font-semibold text-slate-700 mb-1.5">E-mail Corporativo *</label>
+                                        <input type="email" id="email" name="email" required placeholder="contato@empresa.com.br"
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label for="telefone" class="block text-sm font-semibold text-slate-700 mb-1.5">Telefone / WhatsApp *</label>
+                                        <input type="tel" id="telefone" name="telefone" required placeholder="(11) 99999-9999"
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="assunto" class="block text-sm font-semibold text-slate-700 mb-1.5">Serviço de Interesse *</label>
+                                    <select id="assunto" name="assunto" required
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all">
+                                        <option value="">Selecione uma opção...</option>
+                                        <option value="Edição de Cadastros e Bancos de Dados">Edição de Cadastros e Bancos de Dados</option>
+                                        <option value="Elaboração de Listas e Diretórios Comerciais">Elaboração de Listas e Diretórios Comerciais</option>
+                                        <option value="Edição e Diagramação de Produtos Gráficos">Edição e Diagramação de Produtos Gráficos</option>
+                                        <option value="Revisão e Padronização Editorial">Revisão e Padronização Editorial</option>
+                                        <option value="Solicitação LGPD / Privacidade">Solicitação LGPD / Privacidade</option>
+                                        <option value="Outros Assuntos">Outros Assuntos</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="mensagem" class="block text-sm font-semibold text-slate-700 mb-1.5">Detalhes do Projeto ou Solicitação *</label>
+                                    <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Descreva brevemente sua necessidade, volume estimado de registros ou formato do produto gráfico..."
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-transparent transition-all"></textarea>
+                                </div>
+
+                                <div class="flex items-start space-x-3">
+                                    <input type="checkbox" id="lgpd-consent" required class="mt-1 w-4 h-4 rounded text-navy-800 border-slate-300 focus:ring-navy-800">
+                                    <label for="lgpd-consent" class="text-xs text-slate-600 leading-relaxed">
+                                        Concordo com o tratamento dos meus dados pessoais para fins de atendimento comercial, conforme descrito na <a href="#privacidade" class="text-navy-800 font-semibold underline">Política de Privacidade</a>. *
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-navy-800 hover:bg-blue-700 text-white font-semibold text-sm sm:text-base transition-all shadow-md hover:shadow-lg flex items-center justify-center space-x-2">
+                                    <span>Enviar Solicitação</span>
+                                    <i class="fa-solid fa-paper-plane text-sm"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== RODAPÉ COMPLETO E DESTACADO ==================== -->
+    <footer class="bg-navy-900 text-slate-300 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Coluna 1: Identificação Institucional (Destaque Obrigatório) -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center">
+                            <i class="fa-solid fa-layer-group text-lg"></i>
+                        </div>
+                        <span class="text-lg font-bold text-white tracking-tight">
+                            69.976.292 Honorio Jose Ribeiro Neto
+                        </span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Empresa especializada em edição de cadastros, listas, diretórios comerciais e outros produtos gráficos (CNAE 58.19-1-00), atuando com precisão editorial e conformidade legal.
+                    </p>
+                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-blue-200 font-mono">
+                        <span>CNPJ: 69.976.292/0001-07</span>
+                    </div>
+                </div>
+
+                <!-- Coluna 2: Navegação Rápida -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#quem-somos" class="hover:text-white transition-colors">Quem Somos</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Serviços Editoriais</a></li>
+                        <li><a href="#privacidade" class="hover:text-white transition-colors">Políticas e Privacidade (LGPD)</a></li>
+                        <li><a href="#contato" class="hover:text-white transition-colors">Contato e Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Dados Cadastrais e Endereço Completo (Destaque Obrigatório) -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Dados Empresariais e Endereço</h4>
+                    <div class="p-4 rounded-xl bg-white/5 border border-white/10 space-y-2.5 text-sm">
+                        <p class="text-white font-semibold">
+                            69.976.292 Honorio Jose Ribeiro Neto
+                        </p>
+                        <p class="text-slate-300">
+                            <strong class="text-slate-200">CNPJ:</strong> 69.976.292/0001-07
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            <strong class="text-slate-200">Endereço:</strong> R Deocleciana Serafina de Souza, 232, Casa 3, Veloso, Osasco - SP, CEP: 06154-030, Brasil
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra Inferior do Rodapé -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 text-center sm:text-left">
+                <p>
+                    &copy; <span id="current-year"></span> <strong>69.976.292 Honorio Jose Ribeiro Neto</strong> — CNPJ: 69.976.292/0001-07. Todos os direitos reservados.
+                </p>
+                <p>
+                    R Deocleciana Serafina de Souza, 232, Casa 3, Veloso, Osasco - SP, CEP 06154-030, Brasil
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+    <script>
+        // Atualiza o ano atual automaticamente no rodapé
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Controle do Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+
+        // Fecha o menu mobile ao clicar em um link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Controle das Abas da Política de Privacidade (LGPD)
+        function switchPrivacyTab(tabId) {
+            // Oculta todos os conteúdos
+            document.querySelectorAll('.privacy-tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Reseta estilo de todos os botões
+            document.querySelectorAll('.privacy-tab-btn').forEach(btn => {
+                btn.classList.remove('text-navy-900', 'bg-white', 'border-b-2', 'border-navy-800', 'font-semibold');
+                btn.classList.add('text-slate-600', 'font-medium');
+            });
+
+            // Ativa o conteúdo selecionado
+            const selectedContent = document.getElementById(tabId);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // Destaca o botão selecionado
+            const activeBtn = document.getElementById('btn-' + tabId);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-600', 'font-medium');
+                activeBtn.classList.add('text-navy-900', 'bg-white', 'border-b-2', 'border-navy-800', 'font-semibold');
+            }
+        }
+
+        // Validação e Envio Simulado do Formulário de Contato (sem uso de alert)
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const feedbackIcon = document.getElementById('feedback-icon');
+        const feedbackTitle = document.getElementById('feedback-title');
+        const feedbackMessage = document.getElementById('feedback-message');
+
+        function showFeedback(type, title, message) {
+            formFeedback.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-800', 'bg-red-50', 'border-red-200', 'text-red-800');
+            feedbackIcon.classList.remove('fa-circle-check', 'text-emerald-600', 'fa-circle-exclamation', 'text-red-600');
+
+            if (type === 'success') {
+                formFeedback.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-800');
+                feedbackIcon.classList.add('fa-circle-check', 'text-emerald-600');
+            } else {
+                formFeedback.classList.add('bg-red-50', 'border-red-200', 'text-red-800');
+                feedbackIcon.classList.add('fa-circle-exclamation', 'text-red-600');
+            }
+
+            feedbackTitle.textContent = title;
+            feedbackMessage.textContent = message;
+            formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const telefone = document.getElementById('telefone').value.trim();
+            const assunto = document.getElementById('assunto').value.trim();
+            const mensagem = document.getElementById('mensagem').value.trim();
+            const consent = document.getElementById('lgpd-consent').checked;
+
+            if (!nome || !email || !telefone || !assunto || !mensagem) {
+                showFeedback(
+                    'error',
+                    'Campos obrigatórios pendentes',
+                    'Por favor, preencha todos os campos marcados com asterisco (*) antes de enviar.'
+                );
+                return;
+            }
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showFeedback(
+                    'error',
+                    'E-mail inválido',
+                    'Por favor, informe um endereço de e-mail válido para retorno.'
+                );
+                return;
+            }
+
+            if (!consent) {
+                showFeedback(
+                    'error',
+                    'Consentimento necessário',
+                    'Por favor, marque a caixa de concordância com a Política de Privacidade.'
+                );
+                return;
+            }
+
+            // Simula envio bem-sucedido
+            showFeedback(
+                'success',
+                'Solicitação enviada com sucesso!',
+                `Obrigado, ${nome}. Sua mensagem sobre "${assunto}" foi registrada pela 69.976.292 Honorio Jose Ribeiro Neto. Retornaremos em breve.`
+            );
+
+            contactForm.reset();
+        });
+    </script>
 </body>
 </html>
